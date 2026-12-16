@@ -240,8 +240,7 @@ if (!empty($variants)) {
 
                 </div>
 
-                <div class="col-md-6 col-md-offset-1">
-
+                <div class="col-md-6 col-md-offset-1">                
                     <?php if ($hab === 'si') { ?>
                     <!-- Ocultar desde aquí... -->
                     <div class="standard">
@@ -595,7 +594,7 @@ if (!empty($variants)) {
                     </div>
 
                     <!-- Precio Aplicado -->
-                    <div class="col-sm-3 col-xs-6" id="precio_aplicado">
+                    <div class="col-sm-3 col-xs-6" >
                         <div class="form-group">
                             <label><?= lang("precio_venta_u_aplicado") ?></label>
                             <input type="number" id="p_price_aplicado" class="form-control text-center" readonly>

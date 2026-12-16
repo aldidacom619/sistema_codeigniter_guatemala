@@ -131,8 +131,20 @@ $(document).ready(function () {
 
         // Validación de margen de utilidad
         var precio_unitario_real = (p_tipo === 'PRE') ? (p_price / p_factor) : p_limit;
-        if (precio_unitario_real < p_costo_base) {
-            bootbox.alert("¡ALERTA DE PÉRDIDA! El precio resultante ("+precio_unitario_real.toFixed(2)+") es menor al costo.");
+
+
+        if(p_tipo === 'PRE')
+        {
+            var precio_unitario_real = (p_price / p_factor);
+        }
+        else
+        {
+            var precio_unitario_real = (p_price / p_limit);
+        }
+
+        if (precio_unitario_real < p_costo_base) 
+        {
+            bootbox.alert("¡ALERTA DE PÉRDIDA! El precio resultante ("+precio_unitario_real.toFixed(2)+") es menor al costo."); 
             return false;
         }
 

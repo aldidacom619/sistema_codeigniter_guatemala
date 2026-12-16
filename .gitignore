@@ -1,5 +1,5 @@
-application/logs
-application/cache
+app/logs
+app/cache
 updates/
 vendor/
 .htaccess
