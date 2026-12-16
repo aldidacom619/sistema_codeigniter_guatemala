@@ -1,0 +1,92 @@
+/* ==========================================================================
+   ESTILOS PERSONALIZADOS PARA EL POS (PUNTO DE VENTA)
+   ========================================================================== */
+
+/* 1. Fondo de la barra superior (Cabecera) en Azul */
+#header.navbar {
+    background: #428BCA !important;
+    border-bottom: 1px solid #3276B1 !important;
+}
+
+/* 2. Texto del logo y de bienvenida en blanco */
+.navbar-brand span, 
+.header-nav .user span {
+    color: #ffffff !important;
+    font-weight: bold !important;
+}
+
+/* 3. Quitar los recuadros de colores a los botones de la cabecera */
+.header-nav a.btn {
+    background: transparent !important;
+    border: none !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+    font-size: 16px !important;
+    padding: 8px 12px !important;
+}
+
+/* 4. Quitar específicamente los colores de las clases del POS */
+.header-nav a.btn.bblue,
+.header-nav a.btn.blightOrange,
+.header-nav a.btn.bdarkGreen,
+.header-nav a.btn.borange,
+.header-nav a.btn.bred,
+.header-nav a.btn.bblack {
+    background: transparent !important;
+    background-color: transparent !important;
+    border-left: 1px solid rgba(255, 255, 255, 0.1) !important; /* Separador sutil */
+}
+
+/* 5. Efecto Hover: se resalta el botón al pasar el mouse */
+.header-nav a.btn:hover,
+.navbar .nav li.dropdown.open > .dropdown-toggle {
+    background: rgba(255, 255, 255, 0.15) !important; 
+    border-radius: 4px !important;
+}
+
+/* 6. Ajuste especial para el botón de perfil */
+.header-nav a.btn.account {
+    background: transparent !important;
+    margin-right: 10px;
+}
+
+/* 7. Unificar el título de la tabla de productos (opcional, para que combine) */
+#posTable thead th,
+.table > thead:first-child > tr:first-child > th {
+    background-color: #428BCA !important;
+    color: #ffffff !important;
+    border-color: #3276B1 !important;
+}
+
+/* ==========================================================================
+   ARREGLAR EL COLOR DEL TEXTO EN LOS MENÚS DESPLEGABLES (DROPDOWN)
+   ========================================================================== */
+
+/* 1. El texto de las opciones del menú debe ser oscuro para que se lea sobre el fondo blanco */
+.navbar .dropdown-menu li a,
+.header-nav .dropdown-menu li a,
+.dropdown-menu li a {
+    color: #333333 !important; /* Gris oscuro */
+    background-color: transparent !important;
+}
+
+/* 2. El icono de la izquierda de cada opción también debe ser oscuro */
+.navbar .dropdown-menu li a i,
+.header-nav .dropdown-menu li a i,
+.dropdown-menu li a i {
+    color: #555555 !important;
+}
+
+/* 3. Efecto Hover: cuando el mouse pasa por la opción, el fondo se pone gris claro y el texto oscuro */
+.navbar .dropdown-menu li a:hover,
+.header-nav .dropdown-menu li a:hover,
+.dropdown-menu li a:hover {
+    background-color: #f5f5f5 !important; /* Gris clarito */
+    color: #000000 !important; /* Negro puro */
+}
+
+/* 4. Arreglar específicamente el botón de "Cerrar sesión" que está dentro de un <li> distinto */
+.navbar .dropdown-menu li a[href*="logout"],
+.header-nav .dropdown-menu li a[href*="logout"] {
+    color: #333333 !important;
+}

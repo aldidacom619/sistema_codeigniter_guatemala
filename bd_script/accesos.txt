@@ -1,0 +1,20 @@
+***********CREDENCIALES FTP*******************
+USUARIO: corecodeigniter_ftp
+CONTRASEÑA: Boliv1a10*
+
+*************LINK DEL SISTEMA*****************
+https://core.demosistemas.info/admin/login/
+
+****************CREDENCIALES******************
+
+**********DUEÑO ó SUPERADMINISTRADOR**********
+USUARIO = superadmin
+CONTRASEÑA = Superadmin1
+
+***************ADMINISTRADOR****************** 
+USUARIO: admin
+CONTRASEÑA: Admin123*
+
+**************VENDEDOR************************
+USUARIO: Vendedor1
+CONTRASEÑA: Vendedor1

@@ -1,0 +1,30 @@
+
+
+=== NUEVA EJECUCIÓN ===
+1. Entró a edit_fel_config. ID: 1
+DATOS POST: Array
+(
+)
+
+4. Entró sin POST (Abriendo el modal vacío)
+6. Renderizando la vista del modal.
+
+
+=== NUEVA EJECUCIÓN ===
+1. Entró a edit_fel_config. ID: 1
+DATOS POST: Array
+(
+    [nombre_comercial] => PRUEBA BOLSONES
+    [ambiente] => 0
+    [tipo_contribuyente] => FACT
+    [afiliacion_iva] => GEN
+    [codigo_frase] => 1
+    [codigo_escenario] => 1
+    [taxid] => 0
+    [username] => 0
+    [api_key] => 23f06f925afa9437d056accee185d8c2d74cc0c4
+    [edit_fel_config] => Actualizar
+)
+
+2. Pasó validación de formulario. Armado de datos...
+6. Renderizando la vista del modal.
